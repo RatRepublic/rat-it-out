@@ -1,0 +1,26 @@
+# Secrets
+.env
+
+# Database (live data — never commit)
+*.db
+*.db-shm
+*.db-wal
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# Generated images
+pnl_cards/
+pnl_test.png
+test_pnl.png
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+*.log
